@@ -83,11 +83,10 @@ GLFW ve GLM, CMake yapılandırması sırasında indirildiği için ilk yapılan
 ### 1. Depoyu klonlayın
 
 ```powershell
-git clone <GITHUB_REPO_URL>
+git clone https://github.com/yusufemre51/VoxelWorld.git
 cd VoxelWorld
 ```
 
-`<GITHUB_REPO_URL>` bölümünü projenin GitHub adresiyle değiştirin.
 
 ### 2. Projeyi yapılandırın
 
