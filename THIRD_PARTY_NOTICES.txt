@@ -1,0 +1,35 @@
+Third Party Notices
+
+VoxelWorld includes or fetches the following third-party components for production builds:
+
+GLFW 3.3.10
+- Used for window and input handling.
+- Fetched by CMake FetchContent from the upstream GLFW release archive.
+- License: zlib/libpng style, as provided by the GLFW project.
+
+GLM 0.9.9.8
+- Used for vector and matrix math.
+- Fetched by CMake FetchContent from the upstream GLM release archive.
+- License: MIT.
+
+GLAD OpenGL Loader
+- Files are stored under external/glad/.
+- Generated OpenGL 3.3 Core loader code and Khronos platform notices are retained in the generated source/header comments.
+
+stb_image
+- File is stored at external/stb/stb_image.h.
+- Used for runtime TGA texture loading.
+- License: public domain or MIT, as stated in the header.
+
+miniaudio
+- File is stored at external/miniaudio/miniaudio.h.
+- Used for production audio playback.
+- License text is retained at external/miniaudio/LICENSE.
+
+YourCraft texture sources
+- Some checked-in VoxelWorld texture atlases contain copied, cropped, or nearest-neighbour-scaled texture/icon regions from the MIT-licensed YourCraft asset set.
+- The retained production atlases are assets/textures/world_atlas.tga and assets/textures/ui_atlas.tga.
+- The YourCraft MIT license text is retained at licenses/YourCraft-LICENSE.txt.
+
+VoxelWorld application icon
+- assets/icon/VoxelWorld.ico is original project-owned pixel art created for this project.
